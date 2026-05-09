@@ -449,7 +449,7 @@ const Hero = () => {
         0 12px 36px rgba(14, 22, 38, 0.14)
       `,
     }}>
-      The dollar account<br/>
+      The euro account<br/>
       <span style={{ fontStyle:'italic' }}>that opens in 10 seconds.</span>
     </h1>
 
@@ -460,7 +460,7 @@ const Hero = () => {
       textWrap:'pretty',
       textShadow:'0 1px 2px rgba(255,255,255,0.45)',
     }}>
-      Open with just an email. Run your business in dollars from anywhere in the world.
+      Open with just an email. Run your business in euros from anywhere in the world.
       Add a card, US account numbers, or an IBAN when you actually need them.
     </p>
 
